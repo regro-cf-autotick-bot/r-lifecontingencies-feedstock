@@ -3,7 +3,7 @@
 
 package:
   name: r-lifecontingencies
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 777176217fb0ad2cb5c05c381b1afe30ff67ebe5b719ef54f38216d1c1499af8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
